@@ -22,7 +22,7 @@ El pipeline de Jenkins ejecuta **Prowler**, una herramienta de evaluación de se
 
 <div align="center">
 
-<img src="README/diagram-english.png">
+<img src="README/diagram-spanish.png">
 <p><em>(img. 1 – Diagrama de Arquitectura)</em></p>
 </div>
 
