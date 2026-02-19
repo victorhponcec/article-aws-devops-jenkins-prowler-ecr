@@ -1,7 +1,7 @@
-# Proyecto: AUDITORÍA DE SEGURIDAD AUTOMATIZADA DE ENTORNOS NUBE AWS/AZURE/GCP USANDO PROWLER
+# Proyecto: AUDITORÍA DE SEGURIDAD AUTOMATIZADA DE ENTORNOS CLOUD AWS/AZURE/GCP USANDO PROWLER
 **Autor:** Victor Ponce | **Contacto:** [Linkedin](https://www.linkedin.com/in/victorhugoponce) | **Sitio Web:** [victorponce.com](https://victorponce.com)
 
-🇺🇸 **English Version:** [README.md](https://github.com/victorhponcec/portfolio-3tier-serverless-pbc/blob/main/README.md)
+🇺🇸 **English Version:** [README.md](https://github.com/victorhponcec/article-aws-devops-jenkins-prowler-ecr/blob/main/README.md)
 
 **Notas:** *El código para este proyecto se encuentra en un repositorio privado. Contactar conmigo si desean acceder a él.* 
 
