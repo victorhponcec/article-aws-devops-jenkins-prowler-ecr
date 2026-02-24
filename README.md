@@ -12,13 +12,13 @@ The Jenkins pipeline executes **Prowler**, a cloud security assessment tool, to 
 
 ### High-Level Flow
 
-1. AWS infrastructure is launched to host Jenkins.
-2. Jenkins runs a pipeline job (Pipeline script).
+0. AWS infrastructure is launched to host **Jenkins**.
+1. The Job runs on a scheduled **cron trigger**.
+2. Jenkins runs a **pipeline job** (Pipeline script).
 3. Jenkins executes **Prowler** using a public Docker image from AWS ECR.
-4. Prowler generates security audit reports in multiple formats.
+4. Prowler generates **security audit reports** in multiple formats.
 5. Reports are uploaded to an **Amazon S3 bucket**.
 6. **Email notifications** are sent to stakeholders with execution status and report attachments.
-7. The Job runs on a scheduled cron trigger.
 
 <div align="center">
 

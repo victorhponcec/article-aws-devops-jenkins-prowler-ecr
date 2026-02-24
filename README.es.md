@@ -12,13 +12,13 @@ El pipeline de Jenkins ejecuta **Prowler**, una herramienta de evaluación de se
 
 ### Flujo de Alto Nivel
 
-1. Se lanza la infraestructura de AWS para alojar Jenkins.
-2. Jenkins ejecuta un trabajo de pipeline (Script de Pipeline).
+0. Se lanza la infraestructura de AWS para alojar **Jenkins**.
+1. El trabajo se ejecuta mediante un **disparador cron programado (cron)**.
+2. Jenkins ejecuta un trabajo de **pipeline** (Script de Pipeline).
 3. Jenkins ejecuta **Prowler** utilizando una imagen pública de Docker desde AWS ECR.
-4. Prowler genera informes de auditoría de seguridad en múltiples formatos.
+4. Prowler genera **informes de auditoría** de seguridad en múltiples formatos.
 5. Los informes se cargan en un **bucket de Amazon S3**.
 6. Se envían **notificaciones por correo electrónico** a los interesados con el estado de la ejecución y los informes adjuntos.
-7. El trabajo se ejecuta mediante un disparador cron programado.
 
 <div align="center">
 
